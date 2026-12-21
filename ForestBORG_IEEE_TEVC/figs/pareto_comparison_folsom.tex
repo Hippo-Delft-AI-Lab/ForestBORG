@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Folsom reference sets (non-dominated union of five seeds) of ForestBORG and the original POT: mean $\pm$ standard deviation and best value of each objective, and the number of solutions dominated by the other algorithm. Best value per row in bold.}
+\label{tab:pareto_comparison_folsom}
+\begin{tabular}{llrr}
+\toprule
+ & & ForestBORG & POT \\
+\midrule
+\multicolumn{2}{l}{Solutions in reference set} & 728 & 1205 \\
+\multicolumn{2}{l}{Dominated by the other algorithm $\downarrow$} & \textbf{6 (0.8\%)} & 588 (48.8\%) \\
+\midrule
+Water supply cost (shortage index) $\downarrow$ & mean $\pm$ sd & \textbf{0.587 $\pm$ 0.471} & 0.956 $\pm$ 0.676 \\
+ & best & \textbf{0.098} & 0.106 \\
+Peak flood release (cfs) $\downarrow$ & mean $\pm$ sd & \textbf{148{,}780 $\pm$ 45{,}798} & 194{,}207 $\pm$ 36{,}619 \\
+ & best & 62{,}309 & 62{,}309 \\
+Environmental alteration (TAF/day) $\downarrow$ & mean $\pm$ sd & 0.653 $\pm$ 0.382 & \textbf{0.568 $\pm$ 0.576} \\
+ & best & \textbf{0.169} & 0.171 \\
+Hydropower (GWh/yr) $\uparrow$ & mean $\pm$ sd & \textbf{732.6 $\pm$ 22.0} & 731.9 $\pm$ 37.7 \\
+ & best & 746.2 & \textbf{747.0} \\
+\bottomrule
+\end{tabular}
+\end{table}

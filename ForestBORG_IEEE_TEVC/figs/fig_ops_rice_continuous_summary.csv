@@ -1,0 +1,6 @@
+seed,dominant_operator,dominant_share,point_share_end,subtree_share_end,random_share_end,nfe_point_share_ge_90pct
+17,point 1,0.63,0.893,0.107,0.0,29615.0
+42,point 1,0.857,1.0,0.0,0.0,21599.0
+104,subtree 1,0.387,0.604,0.396,0.0,
+303,point 1,0.692,0.846,0.154,0.0,
+902,point 2,0.867,1.0,0.0,0.0,19257.0
